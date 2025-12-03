@@ -1,0 +1,6 @@
+[
+    { "id": 1, "name": "Informatique", "description": "Ordinateurs et accessoires" },
+    { "id": 2, "name": "Sport", "description": "Équipements sportifs" },
+    { "id": 3, "name": "Maison", "description": "Articles pour la maison" }
+  ]
+  
